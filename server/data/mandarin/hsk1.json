@@ -1,5 +1,12 @@
 [
   { "id": 1, "hanzi": "爱", "pinyin": "ài", "english": "to love" },
   { "id": 2, "hanzi": "八", "pinyin": "bā", "english": "eight" },
-  { "id": 3, "hanzi": "爸爸", "pinyin": "bàba", "english": "father" }
+  { "id": 3, "hanzi": "爸爸", "pinyin": "bàba", "english": "father" },
+  { "id": 4, "hanzi": "杯子", "pinyin": "bēizi", "english": "cup" },
+  { "id": 5, "hanzi": "北京", "pinyin": "Běijīng", "english": "Beijing" },
+  { "id": 6, "hanzi": "本", "pinyin": "běn", "english": "measure word for books" },
+  { "id": 7, "hanzi": "不", "pinyin": "bù", "english": "not, no" },
+  { "id": 8, "hanzi": "不客气", "pinyin": "bú kèqi", "english": "you're welcome" },
+  { "id": 9, "hanzi": "菜", "pinyin": "cài", "english": "dish, vegetable" },
+  { "id": 10, "hanzi": "茶", "pinyin": "chá", "english": "tea" }
 ]
