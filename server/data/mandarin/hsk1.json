@@ -7,3030 +7,894 @@
   },
   {
     "id": 2,
-    "hanzi": "爱好",
-    "pinyin": "ài hào",
-    "english": "to like; to be fond of; to take pleasure in; to be keen on"
-  },
-  {
-    "id": 3,
     "hanzi": "八",
     "pinyin": "bā",
     "english": "eight; 8"
   },
   {
-    "id": 4,
-    "hanzi": "爸",
-    "pinyin": "bà",
-    "english": "father"
-  },
-  {
-    "id": 5,
+    "id": 3,
     "hanzi": "爸爸",
     "pinyin": "bà ba",
     "english": "(coll.) father; dad"
   },
   {
-    "id": 6,
-    "hanzi": "吧",
-    "pinyin": "bā",
-    "english": "bar (loanword) (serving drinks, or providing Internet access etc)"
-  },
-  {
-    "id": 7,
-    "hanzi": "白",
-    "pinyin": "Bái",
-    "english": "surname Bai"
-  },
-  {
-    "id": 8,
-    "hanzi": "白天",
-    "pinyin": "bái tiān",
-    "english": "daytime"
-  },
-  {
-    "id": 9,
-    "hanzi": "百",
-    "pinyin": "Bǎi",
-    "english": "surname Bai"
-  },
-  {
-    "id": 10,
-    "hanzi": "班",
-    "pinyin": "Bān",
-    "english": "surname Ban"
-  },
-  {
-    "id": 11,
-    "hanzi": "半",
-    "pinyin": "bàn",
-    "english": "half"
-  },
-  {
-    "id": 12,
-    "hanzi": "半年",
-    "pinyin": "bàn nián",
-    "english": "half a year"
-  },
-  {
-    "id": 13,
-    "hanzi": "半天",
-    "pinyin": "bàn tiān",
-    "english": "half of the day"
-  },
-  {
-    "id": 14,
-    "hanzi": "帮",
-    "pinyin": "bāng",
-    "english": "old variant of 帮"
-  },
-  {
-    "id": 15,
-    "hanzi": "帮忙",
-    "pinyin": "bāng máng",
-    "english": "to help"
-  },
-  {
-    "id": 16,
-    "hanzi": "包",
-    "pinyin": "Bāo",
-    "english": "surname Bao"
-  },
-  {
-    "id": 17,
-    "hanzi": "包子",
-    "pinyin": "bāo zi",
-    "english": "bao (steamed stuffed bun)"
-  },
-  {
-    "id": 18,
-    "hanzi": "杯",
-    "pinyin": "bēi",
-    "english": "cup"
-  },
-  {
-    "id": 19,
+    "id": 4,
     "hanzi": "杯子",
     "pinyin": "bēi zi",
     "english": "cup"
   },
   {
-    "id": 20,
-    "hanzi": "北",
-    "pinyin": "běi",
-    "english": "north"
-  },
-  {
-    "id": 21,
-    "hanzi": "北边",
-    "pinyin": "běi biān",
-    "english": "north"
-  },
-  {
-    "id": 22,
+    "id": 5,
     "hanzi": "北京",
     "pinyin": "Běi jīng",
     "english": "Beijing, capital of the People's Republic of China"
   },
   {
-    "id": 23,
+    "id": 6,
     "hanzi": "本",
     "pinyin": "běn",
     "english": "root"
   },
   {
-    "id": 24,
-    "hanzi": "本子",
-    "pinyin": "běn zi",
-    "english": "book"
-  },
-  {
-    "id": 25,
-    "hanzi": "比",
-    "pinyin": "Bǐ",
-    "english": "Belgium"
-  },
-  {
-    "id": 26,
-    "hanzi": "别",
-    "pinyin": "Bié",
-    "english": "surname Bie"
-  },
-  {
-    "id": 27,
-    "hanzi": "别的",
-    "pinyin": "bié de",
-    "english": "else"
-  },
-  {
-    "id": 28,
-    "hanzi": "别人",
-    "pinyin": "bié ren",
-    "english": "other people; others; other person"
-  },
-  {
-    "id": 29,
-    "hanzi": "病",
-    "pinyin": "bìng",
-    "english": "illness"
-  },
-  {
-    "id": 30,
-    "hanzi": "病人",
-    "pinyin": "bìng rén",
-    "english": "sick person"
-  },
-  {
-    "id": 31,
+    "id": 7,
     "hanzi": "不",
     "pinyin": "bù",
     "english": "no; not so"
   },
   {
-    "id": 32,
-    "hanzi": "不大",
-    "pinyin": "bù dà",
-    "english": "not very"
-  },
-  {
-    "id": 33,
-    "hanzi": "不对",
-    "pinyin": "bù duì",
-    "english": "incorrect"
-  },
-  {
-    "id": 34,
+    "id": 8,
     "hanzi": "不客气",
     "pinyin": "bù kè qi",
     "english": "you're welcome"
   },
   {
-    "id": 35,
-    "hanzi": "不用",
-    "pinyin": "bù yòng",
-    "english": "need not"
-  },
-  {
-    "id": 36,
+    "id": 9,
     "hanzi": "菜",
     "pinyin": "cài",
     "english": "dish (type of food)"
   },
   {
-    "id": 37,
+    "id": 10,
     "hanzi": "茶",
     "pinyin": "chá",
     "english": "tea"
   },
   {
-    "id": 38,
-    "hanzi": "差",
-    "pinyin": "chā",
-    "english": "difference; discrepancy"
-  },
-  {
-    "id": 39,
-    "hanzi": "常",
-    "pinyin": "Cháng",
-    "english": "surname Chang"
-  },
-  {
-    "id": 40,
-    "hanzi": "常常",
-    "pinyin": "cháng cháng",
-    "english": "frequently"
-  },
-  {
-    "id": 41,
-    "hanzi": "唱",
-    "pinyin": "chàng",
-    "english": "to sing"
-  },
-  {
-    "id": 42,
-    "hanzi": "唱歌",
-    "pinyin": "chàng gē",
-    "english": "to sing a song"
-  },
-  {
-    "id": 43,
-    "hanzi": "车",
-    "pinyin": "Chē",
-    "english": "surname Che"
-  },
-  {
-    "id": 44,
-    "hanzi": "车票",
-    "pinyin": "chē piào",
-    "english": "ticket (for a bus or train)"
-  },
-  {
-    "id": 45,
-    "hanzi": "车上",
-    "pinyin": "chē shàng",
-    "english": "Car"
-  },
-  {
-    "id": 46,
-    "hanzi": "车站",
-    "pinyin": "chē zhàn",
-    "english": "rail station"
-  },
-  {
-    "id": 47,
+    "id": 11,
     "hanzi": "吃",
     "pinyin": "chī",
     "english": "to eat; to consume"
   },
   {
-    "id": 48,
-    "hanzi": "吃饭",
-    "pinyin": "chī fàn",
-    "english": "to have a meal"
+    "id": 12,
+    "hanzi": "出租车",
+    "pinyin": "chū zū chē",
+    "english": "taxi"
   },
   {
-    "id": 49,
-    "hanzi": "出",
-    "pinyin": "chū",
-    "english": "to go out"
-  },
-  {
-    "id": 50,
-    "hanzi": "出来",
-    "pinyin": "chū lái",
-    "english": "to come out"
-  },
-  {
-    "id": 51,
-    "hanzi": "出去",
-    "pinyin": "chū qù",
-    "english": "to go out"
-  },
-  {
-    "id": 52,
-    "hanzi": "穿",
-    "pinyin": "chuān",
-    "english": "to wear"
-  },
-  {
-    "id": 53,
-    "hanzi": "床",
-    "pinyin": "chuáng",
-    "english": "bed"
-  },
-  {
-    "id": 54,
-    "hanzi": "次",
-    "pinyin": "cì",
-    "english": "next in sequence"
-  },
-  {
-    "id": 55,
-    "hanzi": "从",
-    "pinyin": "cóng",
-    "english": "variant of 从"
-  },
-  {
-    "id": 56,
-    "hanzi": "错",
-    "pinyin": "Cuò",
-    "english": "surname Cuo"
-  },
-  {
-    "id": 57,
-    "hanzi": "打",
-    "pinyin": "dá",
-    "english": "dozen (loanword)"
-  },
-  {
-    "id": 58,
-    "hanzi": "打车",
-    "pinyin": "dǎ chē",
-    "english": "to take a taxi (in town)"
-  },
-  {
-    "id": 59,
+    "id": 13,
     "hanzi": "打电话",
     "pinyin": "dǎ diàn huà",
     "english": "to make a telephone call"
   },
   {
-    "id": 60,
-    "hanzi": "打开",
-    "pinyin": "dǎ kāi",
-    "english": "to open"
-  },
-  {
-    "id": 61,
-    "hanzi": "打球",
-    "pinyin": "dǎ qiú",
-    "english": "to play ball"
-  },
-  {
-    "id": 62,
+    "id": 14,
     "hanzi": "大",
     "pinyin": "dà",
     "english": "big; large; great"
   },
   {
-    "id": 63,
-    "hanzi": "大学",
-    "pinyin": "Dà xué",
-    "english": "the Great Learning, one of the Four Books 四书 in Confucianism"
-  },
-  {
-    "id": 64,
-    "hanzi": "大学生",
-    "pinyin": "dà xué shēng",
-    "english": "university student"
-  },
-  {
-    "id": 65,
-    "hanzi": "到",
-    "pinyin": "dào",
-    "english": "to reach; to arrive"
-  },
-  {
-    "id": 66,
-    "hanzi": "地",
-    "pinyin": "de",
-    "english": "-ly"
-  },
-  {
-    "id": 67,
-    "hanzi": "地点",
-    "pinyin": "dì diǎn",
-    "english": "place"
-  },
-  {
-    "id": 68,
-    "hanzi": "地方",
-    "pinyin": "dì fāng",
-    "english": "region"
-  },
-  {
-    "id": 69,
-    "hanzi": "地上",
-    "pinyin": "dì shang",
-    "english": "on the ground"
-  },
-  {
-    "id": 70,
-    "hanzi": "地图",
-    "pinyin": "dì tú",
-    "english": "map"
-  },
-  {
-    "id": 71,
+    "id": 15,
     "hanzi": "的",
     "pinyin": "de",
     "english": "of; ~'s (possessive particle)"
   },
   {
-    "id": 72,
-    "hanzi": "得到",
-    "pinyin": "dé dào",
-    "english": "to get"
-  },
-  {
-    "id": 73,
-    "hanzi": "等",
-    "pinyin": "děng",
-    "english": "class"
-  },
-  {
-    "id": 74,
-    "hanzi": "弟",
-    "pinyin": "dì",
-    "english": "younger brother"
-  },
-  {
-    "id": 75,
-    "hanzi": "弟弟",
-    "pinyin": "dì di",
-    "english": "younger brother"
-  },
-  {
-    "id": 76,
-    "hanzi": "第",
-    "pinyin": "dì",
-    "english": "(prefix indicating ordinal number, as in 六 \"sixth\")"
-  },
-  {
-    "id": 77,
-    "hanzi": "第二",
-    "pinyin": "dì èr",
-    "english": "second"
-  },
-  {
-    "id": 78,
+    "id": 16,
     "hanzi": "点",
     "pinyin": "diǎn",
     "english": "point"
   },
   {
-    "id": 79,
-    "hanzi": "电",
-    "pinyin": "diàn",
-    "english": "lightning"
-  },
-  {
-    "id": 80,
-    "hanzi": "电话",
-    "pinyin": "diàn huà",
-    "english": "telephone"
-  },
-  {
-    "id": 81,
+    "id": 17,
     "hanzi": "电脑",
     "pinyin": "diàn nǎo",
     "english": "computer"
   },
   {
-    "id": 82,
+    "id": 18,
     "hanzi": "电视",
     "pinyin": "diàn shì",
     "english": "television; TV"
   },
   {
-    "id": 83,
-    "hanzi": "电视机",
-    "pinyin": "diàn shì jī",
-    "english": "television set"
-  },
-  {
-    "id": 84,
+    "id": 19,
     "hanzi": "电影",
     "pinyin": "diàn yǐng",
     "english": "movie; film"
   },
   {
-    "id": 85,
-    "hanzi": "电影院",
-    "pinyin": "diàn yǐng yuàn",
-    "english": "cinema; movie theater"
-  },
-  {
-    "id": 86,
-    "hanzi": "东",
-    "pinyin": "Dōng",
-    "english": "surname Dong"
-  },
-  {
-    "id": 87,
-    "hanzi": "东边",
-    "pinyin": "dōng bian",
-    "english": "east"
-  },
-  {
-    "id": 88,
+    "id": 20,
     "hanzi": "东西",
     "pinyin": "dōng xī",
     "english": "east and west"
   },
   {
-    "id": 89,
-    "hanzi": "动",
-    "pinyin": "dòng",
-    "english": "(of sth) to move"
-  },
-  {
-    "id": 90,
-    "hanzi": "动作",
-    "pinyin": "dòng zuò",
-    "english": "movement; motion; action"
-  },
-  {
-    "id": 91,
+    "id": 21,
     "hanzi": "都",
     "pinyin": "Dū",
     "english": "surname Du"
   },
   {
-    "id": 92,
+    "id": 22,
     "hanzi": "读",
     "pinyin": "dòu",
     "english": "comma"
   },
   {
-    "id": 93,
-    "hanzi": "读书",
-    "pinyin": "dú shū",
-    "english": "to read a book"
-  },
-  {
-    "id": 94,
-    "hanzi": "对",
-    "pinyin": "duì",
-    "english": "right; correct"
-  },
-  {
-    "id": 95,
+    "id": 23,
     "hanzi": "对不起",
     "pinyin": "duì bu qǐ",
     "english": "I'm sorry; excuse me; I beg your pardon"
   },
   {
-    "id": 96,
+    "id": 24,
     "hanzi": "多",
     "pinyin": "duō",
     "english": "many; much"
   },
   {
-    "id": 97,
+    "id": 25,
     "hanzi": "多少",
     "pinyin": "duō shǎo",
     "english": "number"
   },
   {
-    "id": 98,
-    "hanzi": "饿",
-    "pinyin": "è",
-    "english": "to be hungry"
-  },
-  {
-    "id": 99,
+    "id": 26,
     "hanzi": "儿子",
     "pinyin": "ér zi",
     "english": "son"
   },
   {
-    "id": 100,
+    "id": 27,
     "hanzi": "二",
     "pinyin": "èr",
     "english": "two"
   },
   {
-    "id": 101,
-    "hanzi": "饭",
-    "pinyin": "fàn",
-    "english": "cooked rice"
-  },
-  {
-    "id": 102,
-    "hanzi": "饭店",
-    "pinyin": "fàn diàn",
+    "id": 28,
+    "hanzi": "饭馆",
+    "pinyin": "fàn guǎn",
     "english": "restaurant"
   },
   {
-    "id": 103,
-    "hanzi": "房间",
-    "pinyin": "fáng jiān",
-    "english": "room"
-  },
-  {
-    "id": 104,
-    "hanzi": "房子",
-    "pinyin": "fáng zi",
-    "english": "house"
-  },
-  {
-    "id": 105,
-    "hanzi": "放",
-    "pinyin": "fàng",
-    "english": "to put"
-  },
-  {
-    "id": 106,
-    "hanzi": "放假",
-    "pinyin": "fàng jià",
-    "english": "to have a holiday or vacation"
-  },
-  {
-    "id": 107,
-    "hanzi": "放学",
-    "pinyin": "fàng xué",
-    "english": "to dismiss students at the end of the school day"
-  },
-  {
-    "id": 108,
-    "hanzi": "飞",
-    "pinyin": "fēi",
-    "english": "to fly"
-  },
-  {
-    "id": 109,
+    "id": 29,
     "hanzi": "飞机",
     "pinyin": "fēi jī",
     "english": "airplane"
   },
   {
-    "id": 110,
-    "hanzi": "非常",
-    "pinyin": "fēi cháng",
-    "english": "very; really"
+    "id": 30,
+    "hanzi": "分钟",
+    "pinyin": "fēn zhōng",
+    "english": "minute"
   },
   {
-    "id": 111,
-    "hanzi": "分",
-    "pinyin": "fēn",
-    "english": "to divide; to separate"
-  },
-  {
-    "id": 112,
-    "hanzi": "风",
-    "pinyin": "fēng",
-    "english": "wind"
-  },
-  {
-    "id": 113,
-    "hanzi": "干",
-    "pinyin": "gān",
-    "english": "old variant of 干"
-  },
-  {
-    "id": 114,
-    "hanzi": "干净",
-    "pinyin": "gān jìng",
-    "english": "clean"
-  },
-  {
-    "id": 115,
-    "hanzi": "干什么",
-    "pinyin": "gàn shén me",
-    "english": "what are you doing?"
-  },
-  {
-    "id": 116,
-    "hanzi": "高",
-    "pinyin": "Gāo",
-    "english": "surname Gao"
-  },
-  {
-    "id": 117,
+    "id": 31,
     "hanzi": "高兴",
     "pinyin": "gāo xìng",
     "english": "happy"
   },
   {
-    "id": 118,
-    "hanzi": "告诉",
-    "pinyin": "gào sù",
-    "english": "to press charges; to file a complaint"
-  },
-  {
-    "id": 119,
-    "hanzi": "哥",
-    "pinyin": "gē",
-    "english": "elder brother"
-  },
-  {
-    "id": 120,
-    "hanzi": "哥哥",
-    "pinyin": "gē ge",
-    "english": "older brother"
-  },
-  {
-    "id": 121,
-    "hanzi": "歌",
-    "pinyin": "gē",
-    "english": "song"
-  },
-  {
-    "id": 122,
+    "id": 32,
     "hanzi": "个",
     "pinyin": "gě",
     "english": "used in 自个儿"
   },
   {
-    "id": 123,
-    "hanzi": "给",
-    "pinyin": "gěi",
-    "english": "to"
-  },
-  {
-    "id": 124,
-    "hanzi": "跟",
-    "pinyin": "gēn",
-    "english": "heel"
-  },
-  {
-    "id": 125,
-    "hanzi": "工人",
-    "pinyin": "gōng rén",
-    "english": "worker"
-  },
-  {
-    "id": 126,
+    "id": 33,
     "hanzi": "工作",
     "pinyin": "gōng zuò",
     "english": "to work"
   },
   {
-    "id": 127,
-    "hanzi": "关",
-    "pinyin": "Guān",
-    "english": "surname Guan"
+    "id": 34,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "english": "dog"
   },
   {
-    "id": 128,
-    "hanzi": "关上",
-    "pinyin": "guān shàng",
-    "english": "to close (a door)"
-  },
-  {
-    "id": 129,
-    "hanzi": "贵",
-    "pinyin": "guì",
-    "english": "expensive"
-  },
-  {
-    "id": 130,
-    "hanzi": "国",
-    "pinyin": "Guó",
-    "english": "surname Guo"
-  },
-  {
-    "id": 131,
-    "hanzi": "国家",
-    "pinyin": "guó jiā",
-    "english": "country; nation; state"
-  },
-  {
-    "id": 132,
-    "hanzi": "国外",
-    "pinyin": "guó wài",
-    "english": "abroad"
-  },
-  {
-    "id": 133,
-    "hanzi": "过",
-    "pinyin": "Guō",
-    "english": "surname Guo"
-  },
-  {
-    "id": 134,
-    "hanzi": "还",
-    "pinyin": "Huán",
-    "english": "surname Huan"
-  },
-  {
-    "id": 135,
-    "hanzi": "还是",
-    "pinyin": "hái shi",
-    "english": "still (as before)"
-  },
-  {
-    "id": 136,
-    "hanzi": "还有",
-    "pinyin": "hái yǒu",
-    "english": "furthermore"
-  },
-  {
-    "id": 137,
-    "hanzi": "孩子",
-    "pinyin": "hái zi",
-    "english": "child"
-  },
-  {
-    "id": 138,
+    "id": 35,
     "hanzi": "汉语",
     "pinyin": "Hàn yǔ",
     "english": "Chinese language"
   },
   {
-    "id": 139,
-    "hanzi": "汉字",
-    "pinyin": "hàn zì",
-    "english": "Chinese character"
-  },
-  {
-    "id": 140,
+    "id": 36,
     "hanzi": "好",
     "pinyin": "hǎo",
     "english": "good"
   },
   {
-    "id": 141,
-    "hanzi": "好吃",
-    "pinyin": "hǎo chī",
-    "english": "tasty"
-  },
-  {
-    "id": 142,
-    "hanzi": "好看",
-    "pinyin": "hǎo kàn",
-    "english": "good-looking"
-  },
-  {
-    "id": 143,
-    "hanzi": "好听",
-    "pinyin": "hǎo tīng",
-    "english": "pleasant to hear"
-  },
-  {
-    "id": 144,
-    "hanzi": "好玩儿",
-    "pinyin": "hǎo wán r",
-    "english": "erhua variant of 好玩"
-  },
-  {
-    "id": 145,
-    "hanzi": "号",
-    "pinyin": "háo",
-    "english": "roar"
-  },
-  {
-    "id": 146,
+    "id": 37,
     "hanzi": "喝",
     "pinyin": "hē",
     "english": "to drink"
   },
   {
-    "id": 147,
+    "id": 38,
     "hanzi": "和",
     "pinyin": "hé",
     "english": "old variant of 和"
   },
   {
-    "id": 148,
+    "id": 39,
     "hanzi": "很",
     "pinyin": "hěn",
     "english": "(adverb of degree)"
   },
   {
-    "id": 149,
-    "hanzi": "后",
-    "pinyin": "Hòu",
-    "english": "surname Hou"
-  },
-  {
-    "id": 150,
-    "hanzi": "后边",
-    "pinyin": "hòu bian",
+    "id": 40,
+    "hanzi": "后面",
+    "pinyin": "hòu mian",
     "english": "the back; the rear; the last bit"
   },
   {
-    "id": 151,
-    "hanzi": "后天",
-    "pinyin": "hòu tiān",
-    "english": "the day after tomorrow"
-  },
-  {
-    "id": 152,
-    "hanzi": "花",
-    "pinyin": "Huā",
-    "english": "surname Hua"
-  },
-  {
-    "id": 153,
-    "hanzi": "话",
-    "pinyin": "huà",
-    "english": "dialect"
-  },
-  {
-    "id": 154,
-    "hanzi": "坏",
-    "pinyin": "huài",
-    "english": "bad"
-  },
-  {
-    "id": 155,
+    "id": 41,
     "hanzi": "回",
     "pinyin": "huí",
     "english": "to circle"
   },
   {
-    "id": 156,
-    "hanzi": "回答",
-    "pinyin": "huí dá",
-    "english": "to reply; to answer"
-  },
-  {
-    "id": 157,
-    "hanzi": "回到",
-    "pinyin": "huí dào",
-    "english": "to return to"
-  },
-  {
-    "id": 158,
-    "hanzi": "回家",
-    "pinyin": "huí jiā",
-    "english": "to return home"
-  },
-  {
-    "id": 159,
-    "hanzi": "回来",
-    "pinyin": "huí lai",
-    "english": "to return; to come back"
-  },
-  {
-    "id": 160,
-    "hanzi": "回去",
-    "pinyin": "huí qu",
-    "english": "to return"
-  },
-  {
-    "id": 161,
+    "id": 42,
     "hanzi": "会",
     "pinyin": "huì",
     "english": "can; to have the skill; to know how to"
   },
   {
-    "id": 162,
-    "hanzi": "火车",
-    "pinyin": "huǒ chē",
-    "english": "train"
+    "id": 43,
+    "hanzi": "火车站",
+    "pinyin": "huǒ chē zhàn",
+    "english": "train station"
   },
   {
-    "id": 163,
-    "hanzi": "机场",
-    "pinyin": "jī chǎng",
-    "english": "airport; airfield"
-  },
-  {
-    "id": 164,
-    "hanzi": "机票",
-    "pinyin": "jī piào",
-    "english": "air ticket"
-  },
-  {
-    "id": 165,
-    "hanzi": "鸡蛋",
-    "pinyin": "jī dàn",
-    "english": "(chicken) egg"
-  },
-  {
-    "id": 166,
+    "id": 44,
     "hanzi": "几",
     "pinyin": "jī",
     "english": "small table"
   },
   {
-    "id": 167,
-    "hanzi": "记",
-    "pinyin": "jì",
-    "english": "to record"
-  },
-  {
-    "id": 168,
-    "hanzi": "记得",
-    "pinyin": "jì de",
-    "english": "to remember"
-  },
-  {
-    "id": 169,
-    "hanzi": "记住",
-    "pinyin": "jì zhu",
-    "english": "to remember"
-  },
-  {
-    "id": 170,
+    "id": 45,
     "hanzi": "家",
     "pinyin": "jiā",
     "english": "used in 家伙 and 家俱"
   },
   {
-    "id": 171,
-    "hanzi": "家里",
-    "pinyin": "jiā lǐ",
-    "english": "home"
-  },
-  {
-    "id": 172,
-    "hanzi": "家人",
-    "pinyin": "jiā rén",
-    "english": "family member"
-  },
-  {
-    "id": 173,
-    "hanzi": "间",
-    "pinyin": "jiān",
-    "english": "between"
-  },
-  {
-    "id": 174,
-    "hanzi": "见",
-    "pinyin": "jiàn",
-    "english": "to see"
-  },
-  {
-    "id": 175,
-    "hanzi": "见面",
-    "pinyin": "jiàn miàn",
-    "english": "to meet; to see each other"
-  },
-  {
-    "id": 176,
+    "id": 46,
     "hanzi": "叫",
     "pinyin": "jiào",
     "english": "to shout"
   },
   {
-    "id": 177,
-    "hanzi": "教",
-    "pinyin": "Jiào",
-    "english": "surname Jiao"
-  },
-  {
-    "id": 178,
-    "hanzi": "教学楼",
-    "pinyin": "jiào xué lóu",
-    "english": "teaching block"
-  },
-  {
-    "id": 179,
-    "hanzi": "介绍",
-    "pinyin": "jiè shào",
-    "english": "to introduce (sb to sb)"
-  },
-  {
-    "id": 180,
-    "hanzi": "姐",
-    "pinyin": "jiě",
-    "english": "older sister"
-  },
-  {
-    "id": 181,
-    "hanzi": "姐姐",
-    "pinyin": "jiě jie",
-    "english": "older sister"
-  },
-  {
-    "id": 182,
-    "hanzi": "今年",
-    "pinyin": "jīn nián",
-    "english": "this year"
-  },
-  {
-    "id": 183,
+    "id": 47,
     "hanzi": "今天",
     "pinyin": "jīn tiān",
     "english": "today"
   },
   {
-    "id": 184,
-    "hanzi": "进",
-    "pinyin": "jìn",
-    "english": "to go forward"
-  },
-  {
-    "id": 185,
-    "hanzi": "进来",
-    "pinyin": "jìn lái",
-    "english": "to come in"
-  },
-  {
-    "id": 186,
-    "hanzi": "进去",
-    "pinyin": "jìn qù",
-    "english": "to go in"
-  },
-  {
-    "id": 187,
+    "id": 48,
     "hanzi": "九",
     "pinyin": "jiǔ",
     "english": "nine"
   },
   {
-    "id": 188,
-    "hanzi": "就",
-    "pinyin": "jiù",
-    "english": "(after a suppositional clause) in that case; then"
-  },
-  {
-    "id": 189,
-    "hanzi": "觉得",
-    "pinyin": "jué de",
-    "english": "to think that ...; to feel that ..."
-  },
-  {
-    "id": 190,
+    "id": 49,
     "hanzi": "开",
     "pinyin": "kāi",
     "english": "to open (transitive or intransitive)"
   },
   {
-    "id": 191,
-    "hanzi": "开车",
-    "pinyin": "kāi chē",
-    "english": "to drive a car"
-  },
-  {
-    "id": 192,
-    "hanzi": "开会",
-    "pinyin": "kāi huì",
-    "english": "to hold a meeting"
-  },
-  {
-    "id": 193,
-    "hanzi": "开玩笑",
-    "pinyin": "kāi wán xiào",
-    "english": "to play a joke"
-  },
-  {
-    "id": 194,
+    "id": 50,
     "hanzi": "看",
     "pinyin": "kān",
     "english": "to look after"
   },
   {
-    "id": 195,
-    "hanzi": "看病",
-    "pinyin": "kàn bìng",
-    "english": "to visit a doctor"
-  },
-  {
-    "id": 196,
-    "hanzi": "看到",
-    "pinyin": "kàn dào",
-    "english": "to see"
-  },
-  {
-    "id": 197,
+    "id": 51,
     "hanzi": "看见",
     "pinyin": "kàn jiàn",
     "english": "to see"
   },
   {
-    "id": 198,
-    "hanzi": "考",
-    "pinyin": "kǎo",
-    "english": "to beat"
-  },
-  {
-    "id": 199,
-    "hanzi": "考试",
-    "pinyin": "kǎo shì",
-    "english": "to take an exam"
-  },
-  {
-    "id": 200,
-    "hanzi": "渴",
-    "pinyin": "kě",
-    "english": "thirsty"
-  },
-  {
-    "id": 201,
-    "hanzi": "课",
-    "pinyin": "kè",
-    "english": "subject"
-  },
-  {
-    "id": 202,
-    "hanzi": "课本",
-    "pinyin": "kè běn",
-    "english": "textbook"
-  },
-  {
-    "id": 203,
-    "hanzi": "课文",
-    "pinyin": "kè wén",
-    "english": "text"
-  },
-  {
-    "id": 204,
-    "hanzi": "口",
-    "pinyin": "kǒu",
-    "english": "mouth"
-  },
-  {
-    "id": 205,
+    "id": 52,
     "hanzi": "块",
     "pinyin": "kuài",
     "english": "lump; chunk; piece"
   },
   {
-    "id": 206,
-    "hanzi": "快",
-    "pinyin": "kuài",
-    "english": "rapid"
-  },
-  {
-    "id": 207,
+    "id": 53,
     "hanzi": "来",
     "pinyin": "lái",
     "english": "to come"
   },
   {
-    "id": 208,
-    "hanzi": "来到",
-    "pinyin": "lái dào",
-    "english": "to arrive; to come"
-  },
-  {
-    "id": 209,
-    "hanzi": "老",
-    "pinyin": "lǎo",
-    "english": "prefix used before the surname of a person or a numeral indicating the order of birth of the children in a family or to indicate affection or familiarity"
-  },
-  {
-    "id": 210,
-    "hanzi": "老人",
-    "pinyin": "lǎo rén",
-    "english": "old man or woman"
-  },
-  {
-    "id": 211,
+    "id": 54,
     "hanzi": "老师",
     "pinyin": "lǎo shī",
     "english": "teacher"
   },
   {
-    "id": 212,
+    "id": 55,
     "hanzi": "了",
     "pinyin": "le",
     "english": "(completed action marker)"
   },
   {
-    "id": 213,
-    "hanzi": "累",
-    "pinyin": "lěi",
-    "english": "to accumulate"
-  },
-  {
-    "id": 214,
+    "id": 56,
     "hanzi": "冷",
     "pinyin": "Lěng",
     "english": "surname Leng"
   },
   {
-    "id": 215,
+    "id": 57,
     "hanzi": "里",
     "pinyin": "lǐ",
     "english": "variant of 里"
   },
   {
-    "id": 216,
-    "hanzi": "里边",
-    "pinyin": "lǐ bian",
-    "english": "inside"
-  },
-  {
-    "id": 217,
-    "hanzi": "两",
-    "pinyin": "liǎng",
-    "english": "two"
-  },
-  {
-    "id": 218,
+    "id": 58,
     "hanzi": "零",
     "pinyin": "líng",
     "english": "zero"
   },
   {
-    "id": 219,
+    "id": 59,
     "hanzi": "六",
     "pinyin": "liù",
     "english": "six"
   },
   {
-    "id": 220,
-    "hanzi": "楼",
-    "pinyin": "Lóu",
-    "english": "surname Lou"
-  },
-  {
-    "id": 221,
-    "hanzi": "楼上",
-    "pinyin": "lóu shàng",
-    "english": "upstairs"
-  },
-  {
-    "id": 222,
-    "hanzi": "楼下",
-    "pinyin": "lóu xià",
-    "english": "downstairs"
-  },
-  {
-    "id": 223,
-    "hanzi": "路",
-    "pinyin": "Lù",
-    "english": "surname Lu"
-  },
-  {
-    "id": 224,
-    "hanzi": "路口",
-    "pinyin": "lù kǒu",
-    "english": "crossing"
-  },
-  {
-    "id": 225,
-    "hanzi": "路上",
-    "pinyin": "lù shang",
-    "english": "on the road"
-  },
-  {
-    "id": 226,
-    "hanzi": "妈",
-    "pinyin": "mā",
-    "english": "ma"
-  },
-  {
-    "id": 227,
+    "id": 60,
     "hanzi": "妈妈",
     "pinyin": "mā ma",
     "english": "mama"
   },
   {
-    "id": 228,
-    "hanzi": "马路",
-    "pinyin": "mǎ lù",
-    "english": "street"
-  },
-  {
-    "id": 229,
-    "hanzi": "马上",
-    "pinyin": "mǎ shàng",
-    "english": "at once"
-  },
-  {
-    "id": 230,
+    "id": 61,
     "hanzi": "吗",
     "pinyin": "má",
     "english": "(coll.) what?"
   },
   {
-    "id": 231,
+    "id": 62,
     "hanzi": "买",
     "pinyin": "mǎi",
     "english": "to buy"
   },
   {
-    "id": 232,
-    "hanzi": "慢",
-    "pinyin": "màn",
-    "english": "slow"
+    "id": 63,
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "english": "cat"
   },
   {
-    "id": 233,
-    "hanzi": "忙",
-    "pinyin": "máng",
-    "english": "busy"
-  },
-  {
-    "id": 234,
-    "hanzi": "毛",
-    "pinyin": "Máo",
-    "english": "surname Mao"
-  },
-  {
-    "id": 235,
+    "id": 64,
     "hanzi": "没",
     "pinyin": "méi",
     "english": "(negative prefix for verbs) have not; not"
   },
   {
-    "id": 236,
+    "id": 65,
     "hanzi": "没关系",
     "pinyin": "méi guān xi",
     "english": "it doesn't matter"
   },
   {
-    "id": 237,
-    "hanzi": "没什么",
-    "pinyin": "méi shén me",
-    "english": "nothing"
-  },
-  {
-    "id": 238,
-    "hanzi": "没事儿",
-    "pinyin": "méi shì r",
-    "english": "to have spare time"
-  },
-  {
-    "id": 239,
-    "hanzi": "没有",
-    "pinyin": "méi yǒu",
-    "english": "haven't"
-  },
-  {
-    "id": 240,
-    "hanzi": "妹",
-    "pinyin": "mèi",
-    "english": "younger sister"
-  },
-  {
-    "id": 241,
-    "hanzi": "妹妹",
-    "pinyin": "mèi mei",
-    "english": "younger sister"
-  },
-  {
-    "id": 242,
-    "hanzi": "门",
-    "pinyin": "Mén",
-    "english": "surname Men"
-  },
-  {
-    "id": 243,
-    "hanzi": "门口",
-    "pinyin": "mén kǒu",
-    "english": "doorway"
-  },
-  {
-    "id": 244,
-    "hanzi": "门票",
-    "pinyin": "mén piào",
-    "english": "ticket (for theater, cinema etc)"
-  },
-  {
-    "id": 245,
-    "hanzi": "们",
-    "pinyin": "men",
-    "english": "plural marker for pronouns, and nouns referring to individuals"
-  },
-  {
-    "id": 246,
+    "id": 66,
     "hanzi": "米饭",
     "pinyin": "mǐ fàn",
     "english": "(cooked) rice"
   },
   {
-    "id": 247,
-    "hanzi": "面包",
-    "pinyin": "miàn bāo",
-    "english": "bread"
-  },
-  {
-    "id": 248,
-    "hanzi": "面条儿",
-    "pinyin": "miàn tiáo r",
-    "english": "erhua variant of 面条"
-  },
-  {
-    "id": 249,
+    "id": 67,
     "hanzi": "名字",
     "pinyin": "míng zi",
     "english": "name (of a person or thing)"
   },
   {
-    "id": 250,
-    "hanzi": "明白",
-    "pinyin": "míng bai",
-    "english": "clear"
-  },
-  {
-    "id": 251,
-    "hanzi": "明年",
-    "pinyin": "míng nián",
-    "english": "next year"
-  },
-  {
-    "id": 252,
+    "id": 68,
     "hanzi": "明天",
     "pinyin": "míng tiān",
     "english": "tomorrow"
   },
   {
-    "id": 253,
-    "hanzi": "拿",
-    "pinyin": "ná",
-    "english": "old variant of 拿"
-  },
-  {
-    "id": 254,
+    "id": 69,
     "hanzi": "哪",
     "pinyin": "nǎ",
     "english": "how"
   },
   {
-    "id": 255,
-    "hanzi": "哪儿",
-    "pinyin": "nǎ r",
-    "english": "where?"
-  },
-  {
-    "id": 256,
-    "hanzi": "哪里",
-    "pinyin": "nǎ lǐ",
-    "english": "where?"
-  },
-  {
-    "id": 257,
-    "hanzi": "哪些",
-    "pinyin": "nǎ xiē",
-    "english": "which ones?"
-  },
-  {
-    "id": 258,
+    "id": 70,
     "hanzi": "那",
     "pinyin": "Nā",
     "english": "surname Na"
   },
   {
-    "id": 259,
-    "hanzi": "那边",
-    "pinyin": "nà bian",
-    "english": "over there"
-  },
-  {
-    "id": 260,
-    "hanzi": "那儿",
-    "pinyin": "nà r",
-    "english": "there"
-  },
-  {
-    "id": 261,
-    "hanzi": "那里",
-    "pinyin": "nà li",
-    "english": "there; that place"
-  },
-  {
-    "id": 262,
-    "hanzi": "那些",
-    "pinyin": "nà xiē",
-    "english": "those"
-  },
-  {
-    "id": 263,
-    "hanzi": "奶",
-    "pinyin": "nǎi",
-    "english": "breast"
-  },
-  {
-    "id": 264,
-    "hanzi": "奶奶",
-    "pinyin": "nǎi nai",
-    "english": "(informal) grandma (paternal grandmother)"
-  },
-  {
-    "id": 265,
-    "hanzi": "男",
-    "pinyin": "nán",
-    "english": "male"
-  },
-  {
-    "id": 266,
-    "hanzi": "男孩儿",
-    "pinyin": "nán hái r",
-    "english": "erhua variant of 男孩"
-  },
-  {
-    "id": 267,
-    "hanzi": "男朋友",
-    "pinyin": "nán péng you",
-    "english": "boyfriend"
-  },
-  {
-    "id": 268,
-    "hanzi": "男人",
-    "pinyin": "nán rén",
-    "english": "a man"
-  },
-  {
-    "id": 269,
-    "hanzi": "男生",
-    "pinyin": "nán shēng",
-    "english": "schoolboy"
-  },
-  {
-    "id": 270,
-    "hanzi": "南",
-    "pinyin": "Nán",
-    "english": "surname Nan"
-  },
-  {
-    "id": 271,
-    "hanzi": "南边",
-    "pinyin": "nán bian",
-    "english": "south"
-  },
-  {
-    "id": 272,
-    "hanzi": "难",
-    "pinyin": "nán",
-    "english": "difficult (to...)"
-  },
-  {
-    "id": 273,
+    "id": 71,
     "hanzi": "呢",
     "pinyin": "ne",
     "english": "particle indicating that a previously asked question is to be applied to the preceding word (\"What about ...?\", \"And ...?\")"
   },
   {
-    "id": 274,
+    "id": 72,
     "hanzi": "能",
     "pinyin": "Néng",
     "english": "surname Neng"
   },
   {
-    "id": 275,
+    "id": 73,
     "hanzi": "你",
     "pinyin": "nǐ",
     "english": "you (informal, as opposed to courteous 您)"
   },
   {
-    "id": 276,
-    "hanzi": "你们",
-    "pinyin": "nǐ men",
-    "english": "you (plural)"
-  },
-  {
-    "id": 277,
+    "id": 74,
     "hanzi": "年",
     "pinyin": "Nián",
     "english": "surname Nian"
   },
   {
-    "id": 278,
-    "hanzi": "您",
-    "pinyin": "nín",
-    "english": "you (courteous, as opposed to informal 你)"
-  },
-  {
-    "id": 279,
-    "hanzi": "牛奶",
-    "pinyin": "niú nǎi",
-    "english": "cow's milk"
-  },
-  {
-    "id": 280,
-    "hanzi": "女",
-    "pinyin": "nǚ",
-    "english": "female"
-  },
-  {
-    "id": 281,
+    "id": 75,
     "hanzi": "女儿",
     "pinyin": "nǚ ér",
     "english": "daughter"
   },
   {
-    "id": 282,
-    "hanzi": "女孩儿",
-    "pinyin": "nǚ hái r",
-    "english": "erhua variant of 女孩"
-  },
-  {
-    "id": 283,
-    "hanzi": "女朋友",
-    "pinyin": "nǚ péng you",
-    "english": "girlfriend"
-  },
-  {
-    "id": 284,
-    "hanzi": "女人",
-    "pinyin": "nǚ rén",
-    "english": "woman"
-  },
-  {
-    "id": 285,
-    "hanzi": "女生",
-    "pinyin": "nǚ shēng",
-    "english": "schoolgirl"
-  },
-  {
-    "id": 286,
-    "hanzi": "旁边",
-    "pinyin": "páng biān",
-    "english": "side; adjacent place"
-  },
-  {
-    "id": 287,
-    "hanzi": "跑",
-    "pinyin": "páo",
-    "english": "(of an animal) to paw (the ground)"
-  },
-  {
-    "id": 288,
+    "id": 76,
     "hanzi": "朋友",
     "pinyin": "péng you",
     "english": "friend"
   },
   {
-    "id": 289,
-    "hanzi": "票",
-    "pinyin": "piào",
-    "english": "ticket"
+    "id": 77,
+    "hanzi": "漂亮",
+    "pinyin": "piào liang",
+    "english": "pretty"
   },
   {
-    "id": 290,
+    "id": 78,
+    "hanzi": "苹果",
+    "pinyin": "píng guǒ",
+    "english": "apple"
+  },
+  {
+    "id": 79,
     "hanzi": "七",
     "pinyin": "qī",
     "english": "seven"
   },
   {
-    "id": 291,
-    "hanzi": "起",
-    "pinyin": "qǐ",
-    "english": "to rise"
+    "id": 80,
+    "hanzi": "前面",
+    "pinyin": "qián miàn",
+    "english": "ahead"
   },
   {
-    "id": 292,
-    "hanzi": "起床",
-    "pinyin": "qǐ chuáng",
-    "english": "to get out of bed"
-  },
-  {
-    "id": 293,
-    "hanzi": "起来",
-    "pinyin": "qǐ lai",
-    "english": "to stand up"
-  },
-  {
-    "id": 294,
-    "hanzi": "汽车",
-    "pinyin": "qì chē",
-    "english": "car"
-  },
-  {
-    "id": 295,
-    "hanzi": "前",
-    "pinyin": "qián",
-    "english": "front"
-  },
-  {
-    "id": 296,
-    "hanzi": "前边",
-    "pinyin": "qián bian",
-    "english": "front"
-  },
-  {
-    "id": 297,
-    "hanzi": "前天",
-    "pinyin": "qián tiān",
-    "english": "the day before yesterday"
-  },
-  {
-    "id": 298,
+    "id": 81,
     "hanzi": "钱",
     "pinyin": "Qián",
     "english": "surname Qian"
   },
   {
-    "id": 299,
-    "hanzi": "钱包",
-    "pinyin": "qián bāo",
-    "english": "purse"
-  },
-  {
-    "id": 300,
+    "id": 82,
     "hanzi": "请",
     "pinyin": "qǐng",
     "english": "to ask"
   },
   {
-    "id": 301,
-    "hanzi": "请假",
-    "pinyin": "qǐng jià",
-    "english": "to request leave of absence"
-  },
-  {
-    "id": 302,
-    "hanzi": "请进",
-    "pinyin": "qǐng jìn",
-    "english": "\"please come in\""
-  },
-  {
-    "id": 303,
-    "hanzi": "请问",
-    "pinyin": "qǐng wèn",
-    "english": "Excuse me, may I ask...?"
-  },
-  {
-    "id": 304,
-    "hanzi": "请坐",
-    "pinyin": "qǐng zuò",
-    "english": "please, have a seat"
-  },
-  {
-    "id": 305,
-    "hanzi": "球",
-    "pinyin": "qiú",
-    "english": "ball"
-  },
-  {
-    "id": 306,
+    "id": 83,
     "hanzi": "去",
     "pinyin": "qù",
     "english": "to go"
   },
   {
-    "id": 307,
-    "hanzi": "去年",
-    "pinyin": "qù nián",
-    "english": "last year"
-  },
-  {
-    "id": 308,
+    "id": 84,
     "hanzi": "热",
     "pinyin": "rè",
     "english": "to warm up"
   },
   {
-    "id": 309,
+    "id": 85,
     "hanzi": "人",
     "pinyin": "rén",
     "english": "person; people"
   },
   {
-    "id": 310,
+    "id": 86,
     "hanzi": "认识",
     "pinyin": "rèn shi",
     "english": "to know"
   },
   {
-    "id": 311,
-    "hanzi": "认真",
-    "pinyin": "rèn zhēn",
-    "english": "conscientious"
-  },
-  {
-    "id": 312,
+    "id": 87,
     "hanzi": "日",
     "pinyin": "Rì",
     "english": "abbr. for 本, Japan"
   },
   {
-    "id": 313,
-    "hanzi": "日期",
-    "pinyin": "rì qī",
-    "english": "date"
-  },
-  {
-    "id": 314,
-    "hanzi": "肉",
-    "pinyin": "ròu",
-    "english": "meat"
-  },
-  {
-    "id": 315,
+    "id": 88,
     "hanzi": "三",
     "pinyin": "Sān",
     "english": "surname San"
   },
   {
-    "id": 316,
-    "hanzi": "山",
-    "pinyin": "Shān",
-    "english": "surname Shan"
-  },
-  {
-    "id": 317,
-    "hanzi": "商场",
-    "pinyin": "shāng chǎng",
-    "english": "shopping mall"
-  },
-  {
-    "id": 318,
+    "id": 89,
     "hanzi": "商店",
     "pinyin": "shāng diàn",
     "english": "store; shop"
   },
   {
-    "id": 319,
+    "id": 90,
     "hanzi": "上",
     "pinyin": "shǎng",
     "english": "used in 上声"
   },
   {
-    "id": 320,
-    "hanzi": "上班",
-    "pinyin": "shàng bān",
-    "english": "to go to work"
-  },
-  {
-    "id": 321,
-    "hanzi": "上边",
-    "pinyin": "shàng bian",
-    "english": "the top"
-  },
-  {
-    "id": 322,
-    "hanzi": "上车",
-    "pinyin": "shàng chē",
-    "english": "to get on or into (a bus, train, car etc)"
-  },
-  {
-    "id": 323,
-    "hanzi": "上次",
-    "pinyin": "shàng cì",
-    "english": "last time"
-  },
-  {
-    "id": 324,
-    "hanzi": "上课",
-    "pinyin": "shàng kè",
-    "english": "to go to class"
-  },
-  {
-    "id": 325,
-    "hanzi": "上网",
-    "pinyin": "shàng wǎng",
-    "english": "to go online"
-  },
-  {
-    "id": 326,
+    "id": 91,
     "hanzi": "上午",
     "pinyin": "shàng wǔ",
     "english": "morning"
   },
   {
-    "id": 327,
-    "hanzi": "上学",
-    "pinyin": "shàng xué",
-    "english": "to go to school"
-  },
-  {
-    "id": 328,
+    "id": 92,
     "hanzi": "少",
     "pinyin": "shǎo",
     "english": "few"
   },
   {
-    "id": 329,
-    "hanzi": "身上",
-    "pinyin": "shēn shang",
-    "english": "on the body"
-  },
-  {
-    "id": 330,
-    "hanzi": "身体",
-    "pinyin": "shēn tǐ",
-    "english": "the body"
-  },
-  {
-    "id": 331,
+    "id": 93,
     "hanzi": "什么",
     "pinyin": "shén me",
     "english": "what?"
   },
   {
-    "id": 332,
-    "hanzi": "生病",
-    "pinyin": "shēng bìng",
-    "english": "to fall ill"
-  },
-  {
-    "id": 333,
-    "hanzi": "生气",
-    "pinyin": "shēng qì",
-    "english": "to get angry"
-  },
-  {
-    "id": 334,
-    "hanzi": "生日",
-    "pinyin": "shēng rì",
-    "english": "birthday"
-  },
-  {
-    "id": 335,
+    "id": 94,
     "hanzi": "十",
     "pinyin": "shí",
     "english": "ten"
   },
   {
-    "id": 336,
+    "id": 95,
     "hanzi": "时候",
     "pinyin": "shí hou",
     "english": "time"
   },
   {
-    "id": 337,
-    "hanzi": "时间",
-    "pinyin": "shí jiān",
-    "english": "time"
-  },
-  {
-    "id": 338,
-    "hanzi": "事",
-    "pinyin": "shì",
-    "english": "matter"
-  },
-  {
-    "id": 339,
-    "hanzi": "试",
-    "pinyin": "shì",
-    "english": "to test"
-  },
-  {
-    "id": 340,
+    "id": 96,
     "hanzi": "是",
     "pinyin": "shì",
     "english": "to be (followed by substantives only)"
   },
   {
-    "id": 341,
-    "hanzi": "是不是",
-    "pinyin": "shì bù shì",
-    "english": "is or isn't"
-  },
-  {
-    "id": 342,
-    "hanzi": "手",
-    "pinyin": "shǒu",
-    "english": "hand"
-  },
-  {
-    "id": 343,
-    "hanzi": "手机",
-    "pinyin": "shǒu jī",
-    "english": "cell phone"
-  },
-  {
-    "id": 344,
+    "id": 97,
     "hanzi": "书",
     "pinyin": "Shū",
     "english": "abbr. for 书经"
   },
   {
-    "id": 345,
-    "hanzi": "书包",
-    "pinyin": "shū bāo",
-    "english": "schoolbag"
-  },
-  {
-    "id": 346,
-    "hanzi": "书店",
-    "pinyin": "shū diàn",
-    "english": "bookstore"
-  },
-  {
-    "id": 347,
-    "hanzi": "树",
-    "pinyin": "shù",
-    "english": "tree"
-  },
-  {
-    "id": 348,
+    "id": 98,
     "hanzi": "谁",
     "pinyin": "shéi",
     "english": "who"
   },
   {
-    "id": 349,
+    "id": 99,
     "hanzi": "水",
     "pinyin": "Shuǐ",
     "english": "surname Shui"
   },
   {
-    "id": 350,
+    "id": 100,
     "hanzi": "水果",
     "pinyin": "shuǐ guǒ",
     "english": "fruit"
   },
   {
-    "id": 351,
-    "hanzi": "睡",
-    "pinyin": "shuì",
-    "english": "to sleep"
-  },
-  {
-    "id": 352,
+    "id": 101,
     "hanzi": "睡觉",
     "pinyin": "shuì jiào",
     "english": "to go to bed"
   },
   {
-    "id": 353,
-    "hanzi": "说",
-    "pinyin": "shuì",
-    "english": "to persuade"
-  },
-  {
-    "id": 354,
+    "id": 102,
     "hanzi": "说话",
     "pinyin": "shuō huà",
     "english": "to speak"
   },
   {
-    "id": 355,
+    "id": 103,
     "hanzi": "四",
     "pinyin": "sì",
     "english": "four"
   },
   {
-    "id": 356,
-    "hanzi": "送",
-    "pinyin": "sòng",
-    "english": "to send; to deliver; to transmit"
-  },
-  {
-    "id": 357,
+    "id": 104,
     "hanzi": "岁",
     "pinyin": "suì",
     "english": "variant of 岁, year"
   },
   {
-    "id": 358,
+    "id": 105,
     "hanzi": "他",
     "pinyin": "tā",
     "english": "he; him (used for either sex when the sex is unknown or unimportant)"
   },
   {
-    "id": 359,
-    "hanzi": "他们",
-    "pinyin": "tā men",
-    "english": "they"
-  },
-  {
-    "id": 360,
+    "id": 106,
     "hanzi": "她",
     "pinyin": "tā",
     "english": "she"
   },
   {
-    "id": 361,
-    "hanzi": "她们",
-    "pinyin": "tā men",
-    "english": "they"
-  },
-  {
-    "id": 362,
+    "id": 107,
     "hanzi": "太",
     "pinyin": "tài",
     "english": "highest"
   },
   {
-    "id": 363,
-    "hanzi": "天",
-    "pinyin": "tiān",
-    "english": "day"
-  },
-  {
-    "id": 364,
+    "id": 108,
     "hanzi": "天气",
     "pinyin": "tiān qì",
     "english": "weather"
   },
   {
-    "id": 365,
+    "id": 109,
     "hanzi": "听",
     "pinyin": "yǐn",
     "english": "smile (archaic)"
   },
   {
-    "id": 366,
-    "hanzi": "听到",
-    "pinyin": "tīng dào",
-    "english": "to hear"
-  },
-  {
-    "id": 367,
-    "hanzi": "听见",
-    "pinyin": "tīng jiàn",
-    "english": "to hear"
-  },
-  {
-    "id": 368,
-    "hanzi": "听写",
-    "pinyin": "tīng xiě",
-    "english": "(of a pupil) to write down (in a dictation exercise)"
-  },
-  {
-    "id": 369,
+    "id": 110,
     "hanzi": "同学",
     "pinyin": "tóng xué",
     "english": "to study at the same school"
   },
   {
-    "id": 370,
-    "hanzi": "图书馆",
-    "pinyin": "tú shū guǎn",
-    "english": "library"
+    "id": 111,
+    "hanzi": "喂",
+    "pinyin": "wéi",
+    "english": "hello (when answering the phone)"
   },
   {
-    "id": 371,
-    "hanzi": "外",
-    "pinyin": "wài",
-    "english": "outside"
-  },
-  {
-    "id": 372,
-    "hanzi": "外边",
-    "pinyin": "wài bian",
-    "english": "outside"
-  },
-  {
-    "id": 373,
-    "hanzi": "外国",
-    "pinyin": "wài guó",
-    "english": "foreign (country)"
-  },
-  {
-    "id": 374,
-    "hanzi": "外语",
-    "pinyin": "wài yǔ",
-    "english": "foreign language"
-  },
-  {
-    "id": 375,
-    "hanzi": "玩儿",
-    "pinyin": "wán r",
-    "english": "to play"
-  },
-  {
-    "id": 376,
-    "hanzi": "晚",
-    "pinyin": "wǎn",
-    "english": "evening"
-  },
-  {
-    "id": 377,
-    "hanzi": "晚饭",
-    "pinyin": "wǎn fàn",
-    "english": "evening meal"
-  },
-  {
-    "id": 378,
-    "hanzi": "晚上",
-    "pinyin": "wǎn shang",
-    "english": "evening"
-  },
-  {
-    "id": 379,
-    "hanzi": "网上",
-    "pinyin": "wǎng shàng",
-    "english": "online"
-  },
-  {
-    "id": 380,
-    "hanzi": "网友",
-    "pinyin": "wǎng yǒu",
-    "english": "online friend"
-  },
-  {
-    "id": 381,
-    "hanzi": "忘",
-    "pinyin": "wàng",
-    "english": "to forget"
-  },
-  {
-    "id": 382,
-    "hanzi": "忘记",
-    "pinyin": "wàng jì",
-    "english": "to forget"
-  },
-  {
-    "id": 383,
-    "hanzi": "问",
-    "pinyin": "wèn",
-    "english": "to ask; to inquire"
-  },
-  {
-    "id": 384,
+    "id": 112,
     "hanzi": "我",
     "pinyin": "wǒ",
     "english": "I; me; my"
   },
   {
-    "id": 385,
+    "id": 113,
     "hanzi": "我们",
     "pinyin": "wǒ men",
     "english": "we"
   },
   {
-    "id": 386,
+    "id": 114,
     "hanzi": "五",
     "pinyin": "wǔ",
     "english": "five"
   },
   {
-    "id": 387,
-    "hanzi": "午饭",
-    "pinyin": "wǔ fàn",
-    "english": "lunch"
-  },
-  {
-    "id": 388,
-    "hanzi": "洗",
-    "pinyin": "xǐ",
-    "english": "to wash; to bathe"
-  },
-  {
-    "id": 389,
-    "hanzi": "洗手间",
-    "pinyin": "xǐ shǒu jiān",
-    "english": "toilet"
-  },
-  {
-    "id": 390,
+    "id": 115,
     "hanzi": "喜欢",
     "pinyin": "xǐ huan",
     "english": "to like; to be fond of"
   },
   {
-    "id": 391,
-    "hanzi": "西",
-    "pinyin": "Xī",
-    "english": "the West"
-  },
-  {
-    "id": 392,
-    "hanzi": "西边",
-    "pinyin": "xī biān",
-    "english": "west"
-  },
-  {
-    "id": 393,
+    "id": 116,
     "hanzi": "下",
     "pinyin": "xià",
     "english": "down"
   },
   {
-    "id": 394,
-    "hanzi": "下班",
-    "pinyin": "xià bān",
-    "english": "to finish work"
-  },
-  {
-    "id": 395,
-    "hanzi": "下边",
-    "pinyin": "xià bian",
-    "english": "under"
-  },
-  {
-    "id": 396,
-    "hanzi": "下车",
-    "pinyin": "xià chē",
-    "english": "to get off or out of (a bus, train, car etc)"
-  },
-  {
-    "id": 397,
-    "hanzi": "下次",
-    "pinyin": "xià cì",
-    "english": "next time"
-  },
-  {
-    "id": 398,
-    "hanzi": "下课",
-    "pinyin": "xià kè",
-    "english": "to finish class"
-  },
-  {
-    "id": 399,
+    "id": 117,
     "hanzi": "下午",
     "pinyin": "xià wǔ",
     "english": "afternoon"
   },
   {
-    "id": 400,
+    "id": 118,
     "hanzi": "下雨",
     "pinyin": "xià yǔ",
     "english": "to rain"
   },
   {
-    "id": 401,
-    "hanzi": "先",
-    "pinyin": "xiān",
-    "english": "early"
-  },
-  {
-    "id": 402,
+    "id": 119,
     "hanzi": "先生",
     "pinyin": "xiān sheng",
     "english": "teacher"
   },
   {
-    "id": 403,
+    "id": 120,
     "hanzi": "现在",
     "pinyin": "xiàn zài",
     "english": "now"
   },
   {
-    "id": 404,
+    "id": 121,
     "hanzi": "想",
     "pinyin": "xiǎng",
     "english": "to think (about)"
   },
   {
-    "id": 405,
+    "id": 122,
     "hanzi": "小",
     "pinyin": "xiǎo",
     "english": "small"
   },
   {
-    "id": 406,
-    "hanzi": "小孩儿",
-    "pinyin": "xiǎo hái r",
-    "english": "erhua variant of 小孩"
-  },
-  {
-    "id": 407,
+    "id": 123,
     "hanzi": "小姐",
     "pinyin": "xiǎo jie",
     "english": "young lady"
   },
   {
-    "id": 408,
-    "hanzi": "小朋友",
-    "pinyin": "xiǎo péng yǒu",
-    "english": "child"
+    "id": 124,
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "english": "classifier indicating a small amount or small number greater than 1: some, a few, several"
   },
   {
-    "id": 409,
-    "hanzi": "小时",
-    "pinyin": "xiǎo shí",
-    "english": "hour"
-  },
-  {
-    "id": 410,
-    "hanzi": "小学",
-    "pinyin": "xiǎo xué",
-    "english": "elementary school; primary school"
-  },
-  {
-    "id": 411,
-    "hanzi": "小学生",
-    "pinyin": "xiǎo xué shēng",
-    "english": "primary school student"
-  },
-  {
-    "id": 412,
-    "hanzi": "笑",
-    "pinyin": "xiào",
-    "english": "old variant of 笑"
-  },
-  {
-    "id": 413,
+    "id": 125,
     "hanzi": "写",
     "pinyin": "xiě",
     "english": "to write"
   },
   {
-    "id": 414,
+    "id": 126,
     "hanzi": "谢谢",
     "pinyin": "xiè xie",
     "english": "to thank"
   },
   {
-    "id": 415,
-    "hanzi": "新",
-    "pinyin": "Xīn",
-    "english": "abbr. for Xinjiang 疆 or Singapore 坡"
-  },
-  {
-    "id": 416,
-    "hanzi": "新年",
-    "pinyin": "xīn nián",
-    "english": "New Year"
-  },
-  {
-    "id": 417,
+    "id": 127,
     "hanzi": "星期",
     "pinyin": "xīng qī",
     "english": "week"
   },
   {
-    "id": 418,
-    "hanzi": "星期日",
-    "pinyin": "Xīng qī rì",
-    "english": "Sunday"
-  },
-  {
-    "id": 419,
-    "hanzi": "星期天",
-    "pinyin": "Xīng qī tiān",
-    "english": "Sunday"
-  },
-  {
-    "id": 420,
-    "hanzi": "行",
-    "pinyin": "háng",
-    "english": "row"
-  },
-  {
-    "id": 421,
-    "hanzi": "休息",
-    "pinyin": "xiū xi",
-    "english": "rest"
-  },
-  {
-    "id": 422,
-    "hanzi": "学",
-    "pinyin": "xué",
-    "english": "to learn"
-  },
-  {
-    "id": 423,
+    "id": 128,
     "hanzi": "学生",
     "pinyin": "xué sheng",
     "english": "student"
   },
   {
-    "id": 424,
+    "id": 129,
     "hanzi": "学习",
     "pinyin": "xué xí",
     "english": "to learn"
   },
   {
-    "id": 425,
+    "id": 130,
     "hanzi": "学校",
     "pinyin": "xué xiào",
     "english": "school"
   },
   {
-    "id": 426,
-    "hanzi": "学院",
-    "pinyin": "xué yuàn",
-    "english": "college"
-  },
-  {
-    "id": 427,
-    "hanzi": "要",
-    "pinyin": "yāo",
-    "english": "(bound form) to demand; to coerce"
-  },
-  {
-    "id": 428,
-    "hanzi": "也",
-    "pinyin": "Yě",
-    "english": "surname Ye"
-  },
-  {
-    "id": 429,
-    "hanzi": "页",
-    "pinyin": "xié",
-    "english": "head"
-  },
-  {
-    "id": 430,
-    "hanzi": "爷爷",
-    "pinyin": "yé ye",
-    "english": "(coll.) father's father"
-  },
-  {
-    "id": 431,
+    "id": 131,
     "hanzi": "一",
     "pinyin": "yī",
     "english": "one"
   },
   {
-    "id": 432,
-    "hanzi": "一半",
-    "pinyin": "yī bàn",
-    "english": "half"
-  },
-  {
-    "id": 433,
-    "hanzi": "一边",
-    "pinyin": "yī biān",
-    "english": "one side"
-  },
-  {
-    "id": 434,
-    "hanzi": "一点儿",
-    "pinyin": "yī diǎn r",
-    "english": "erhua variant of 一点"
-  },
-  {
-    "id": 435,
-    "hanzi": "一会儿",
-    "pinyin": "yī huì r",
-    "english": "a moment"
-  },
-  {
-    "id": 436,
-    "hanzi": "一块儿",
-    "pinyin": "yī kuài r",
-    "english": "erhua variant of 一块"
-  },
-  {
-    "id": 437,
-    "hanzi": "一起",
-    "pinyin": "yī qǐ",
-    "english": "in the same place"
-  },
-  {
-    "id": 438,
-    "hanzi": "一下儿",
-    "pinyin": "yī xià r",
-    "english": "erhua variant of 一下"
-  },
-  {
-    "id": 439,
-    "hanzi": "一些",
-    "pinyin": "yī xiē",
-    "english": "some"
-  },
-  {
-    "id": 440,
-    "hanzi": "一样",
-    "pinyin": "yī yàng",
-    "english": "same"
-  },
-  {
-    "id": 441,
+    "id": 132,
     "hanzi": "衣服",
     "pinyin": "yī fu",
     "english": "clothes"
   },
   {
-    "id": 442,
+    "id": 133,
     "hanzi": "医生",
     "pinyin": "yī shēng",
     "english": "doctor"
   },
   {
-    "id": 443,
+    "id": 134,
     "hanzi": "医院",
     "pinyin": "yī yuàn",
     "english": "hospital"
   },
   {
-    "id": 444,
-    "hanzi": "用",
-    "pinyin": "yòng",
-    "english": "to use"
+    "id": 135,
+    "hanzi": "椅子",
+    "pinyin": "yǐ zi",
+    "english": "chair"
   },
   {
-    "id": 445,
+    "id": 136,
     "hanzi": "有",
     "pinyin": "yǒu",
     "english": "to have; there is"
   },
   {
-    "id": 446,
-    "hanzi": "有的",
-    "pinyin": "yǒu de",
-    "english": "(there are) some (who are...)"
-  },
-  {
-    "id": 447,
-    "hanzi": "有名",
-    "pinyin": "yǒu míng",
-    "english": "famous"
-  },
-  {
-    "id": 448,
-    "hanzi": "有时",
-    "pinyin": "yǒu shí",
-    "english": "sometimes"
-  },
-  {
-    "id": 449,
-    "hanzi": "有时候",
-    "pinyin": "yǒu shí hou",
-    "english": "sometimes"
-  },
-  {
-    "id": 450,
-    "hanzi": "有些",
-    "pinyin": "yǒu xiē",
-    "english": "some"
-  },
-  {
-    "id": 451,
-    "hanzi": "有一些",
-    "pinyin": "yǒu yī xiē",
-    "english": "somewhat"
-  },
-  {
-    "id": 452,
-    "hanzi": "有用",
-    "pinyin": "yǒu yòng",
-    "english": "useful"
-  },
-  {
-    "id": 453,
-    "hanzi": "右",
-    "pinyin": "yòu",
-    "english": "(bound form) right; right-hand side"
-  },
-  {
-    "id": 454,
-    "hanzi": "右边",
-    "pinyin": "yòu bian",
-    "english": "right side"
-  },
-  {
-    "id": 455,
-    "hanzi": "雨",
-    "pinyin": "yǔ",
-    "english": "rain"
-  },
-  {
-    "id": 456,
-    "hanzi": "元",
-    "pinyin": "Yuán",
-    "english": "surname Yuan"
-  },
-  {
-    "id": 457,
-    "hanzi": "远",
-    "pinyin": "yuǎn",
-    "english": "far"
-  },
-  {
-    "id": 458,
+    "id": 137,
     "hanzi": "月",
     "pinyin": "yuè",
     "english": "moon"
   },
   {
-    "id": 459,
-    "hanzi": "再",
-    "pinyin": "zài",
-    "english": "again; once more; re-"
-  },
-  {
-    "id": 460,
+    "id": 138,
     "hanzi": "再见",
     "pinyin": "zài jiàn",
     "english": "goodbye"
   },
   {
-    "id": 461,
+    "id": 139,
     "hanzi": "在",
     "pinyin": "zài",
     "english": "to exist; to be alive"
   },
   {
-    "id": 462,
-    "hanzi": "在家",
-    "pinyin": "zài jiā",
-    "english": "to be at home"
-  },
-  {
-    "id": 463,
-    "hanzi": "早",
-    "pinyin": "zǎo",
-    "english": "early"
-  },
-  {
-    "id": 464,
-    "hanzi": "早饭",
-    "pinyin": "zǎo fàn",
-    "english": "breakfast"
-  },
-  {
-    "id": 465,
-    "hanzi": "早上",
-    "pinyin": "zǎo shang",
-    "english": "early morning"
-  },
-  {
-    "id": 466,
+    "id": 140,
     "hanzi": "怎么",
     "pinyin": "zěn me",
     "english": "how?"
   },
   {
-    "id": 467,
-    "hanzi": "站",
-    "pinyin": "zhàn",
-    "english": "station"
+    "id": 141,
+    "hanzi": "怎么样",
+    "pinyin": "zěn me yàng",
+    "english": "how?"
   },
   {
-    "id": 468,
-    "hanzi": "找",
-    "pinyin": "zhǎo",
-    "english": "to try to find"
-  },
-  {
-    "id": 469,
-    "hanzi": "找到",
-    "pinyin": "zhǎo dào",
-    "english": "to find"
-  },
-  {
-    "id": 470,
+    "id": 142,
     "hanzi": "这",
     "pinyin": "zhè",
     "english": "(pronoun) this; these"
   },
   {
-    "id": 471,
-    "hanzi": "这边",
-    "pinyin": "zhè biān",
-    "english": "this side"
-  },
-  {
-    "id": 472,
-    "hanzi": "这儿",
-    "pinyin": "zhè r",
-    "english": "here"
-  },
-  {
-    "id": 473,
-    "hanzi": "这里",
-    "pinyin": "zhè lǐ",
-    "english": "variant of 这里"
-  },
-  {
-    "id": 474,
-    "hanzi": "这些",
-    "pinyin": "zhè xiē",
-    "english": "these"
-  },
-  {
-    "id": 475,
-    "hanzi": "着",
-    "pinyin": "zhāo",
-    "english": "(chess) move"
-  },
-  {
-    "id": 476,
-    "hanzi": "真",
-    "pinyin": "zhēn",
-    "english": "really"
-  },
-  {
-    "id": 477,
-    "hanzi": "真的",
-    "pinyin": "zhēn de",
-    "english": "really, truly, indeed"
-  },
-  {
-    "id": 478,
-    "hanzi": "正",
-    "pinyin": "zhēng",
-    "english": "first month of the lunar year"
-  },
-  {
-    "id": 479,
-    "hanzi": "正在",
-    "pinyin": "zhèng zài",
-    "english": "just at (that time)"
-  },
-  {
-    "id": 480,
-    "hanzi": "知道",
-    "pinyin": "zhī dào",
-    "english": "to know; to become aware of"
-  },
-  {
-    "id": 481,
-    "hanzi": "知识",
-    "pinyin": "zhī shi",
-    "english": "knowledge"
-  },
-  {
-    "id": 482,
-    "hanzi": "中",
-    "pinyin": "Zhōng",
-    "english": "China"
-  },
-  {
-    "id": 483,
+    "id": 143,
     "hanzi": "中国",
     "pinyin": "Zhōng guó",
     "english": "China"
   },
   {
-    "id": 484,
-    "hanzi": "中间",
-    "pinyin": "zhōng jiān",
-    "english": "the middle; the inside"
-  },
-  {
-    "id": 485,
-    "hanzi": "中文",
-    "pinyin": "Zhōng wén",
-    "english": "Chinese language"
-  },
-  {
-    "id": 486,
+    "id": 144,
     "hanzi": "中午",
     "pinyin": "zhōng wǔ",
     "english": "noon"
   },
   {
-    "id": 487,
-    "hanzi": "中学",
-    "pinyin": "zhōng xué",
-    "english": "middle school"
-  },
-  {
-    "id": 488,
-    "hanzi": "中学生",
-    "pinyin": "zhōng xué shēng",
-    "english": "middle-school student"
-  },
-  {
-    "id": 489,
-    "hanzi": "重",
-    "pinyin": "chóng",
-    "english": "to repeat"
-  },
-  {
-    "id": 490,
-    "hanzi": "重要",
-    "pinyin": "zhòng yào",
-    "english": "important"
-  },
-  {
-    "id": 491,
+    "id": 145,
     "hanzi": "住",
     "pinyin": "zhù",
     "english": "to live"
   },
   {
-    "id": 492,
-    "hanzi": "准备",
-    "pinyin": "zhǔn bèi",
-    "english": "preparation"
-  },
-  {
-    "id": 493,
+    "id": 146,
     "hanzi": "桌子",
     "pinyin": "zhuō zi",
     "english": "table"
   },
   {
-    "id": 494,
+    "id": 147,
     "hanzi": "字",
     "pinyin": "zì",
     "english": "letter"
   },
   {
-    "id": 495,
-    "hanzi": "子",
-    "pinyin": "zǐ",
-    "english": "son"
-  },
-  {
-    "id": 496,
-    "hanzi": "走",
-    "pinyin": "zǒu",
-    "english": "to walk"
-  },
-  {
-    "id": 497,
-    "hanzi": "走路",
-    "pinyin": "zǒu lù",
-    "english": "to walk"
-  },
-  {
-    "id": 498,
-    "hanzi": "最",
-    "pinyin": "zuì",
-    "english": "variant of 最"
-  },
-  {
-    "id": 499,
-    "hanzi": "最好",
-    "pinyin": "zuì hǎo",
-    "english": "best"
-  },
-  {
-    "id": 500,
-    "hanzi": "最后",
-    "pinyin": "zuì hòu",
-    "english": "final"
-  },
-  {
-    "id": 501,
+    "id": 148,
     "hanzi": "昨天",
     "pinyin": "zuó tiān",
     "english": "yesterday"
   },
   {
-    "id": 502,
-    "hanzi": "左",
-    "pinyin": "Zuǒ",
-    "english": "surname Zuo"
-  },
-  {
-    "id": 503,
-    "hanzi": "左边",
-    "pinyin": "zuǒ bian",
-    "english": "left"
-  },
-  {
-    "id": 504,
+    "id": 149,
     "hanzi": "坐",
     "pinyin": "Zuò",
     "english": "surname Zuo"
   },
   {
-    "id": 505,
-    "hanzi": "坐下",
-    "pinyin": "zuò xia",
-    "english": "to sit down"
-  },
-  {
-    "id": 506,
+    "id": 150,
     "hanzi": "做",
     "pinyin": "zuò",
     "english": "to make; to produce"
