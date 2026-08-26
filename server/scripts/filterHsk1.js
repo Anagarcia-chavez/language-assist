@@ -11,7 +11,7 @@ function getMeaning(form) {
 }
 
 const hsk1 = data
-  .filter(entry => entry.level.includes('new-1'))
+  .filter(entry => entry.level.includes('old-1'))
   .map((entry, i) => ({
     id: i + 1,
     hanzi: entry.simplified,
